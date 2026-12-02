@@ -1,30 +1,17 @@
-# 👋 Hi, I’m Kyle Schang [(@kmschang)](https://www.github.com/kmschang)
+```
+ __  __           ___               ____            __
+/\ \/\ \         /\_ \             /\  _`\         /\ \
+\ \ \/'/'  __  __\//\ \      __    \ \,\L\_\    ___\ \ \___      __      ___      __
+ \ \ , <  /\ \/\ \ \ \ \   /'__`\   \/_\__ \   /'___\ \  _ `\  /'__`\  /' _ `\  /'_ `\
+  \ \ \\`\\ \ \_\ \ \_\ \_/\  __/     /\ \L\ \/\ \__/\ \ \ \ \/\ \L\.\_/\ \/\ \/\ \L\ \
+   \ \_\ \_\/`____ \/\____\ \____\    \ `\____\ \____\\ \_\ \_\ \__/.\_\ \_\ \_\ \____ \
+    \/_/\/_/`/___/> \/____/\/____/     \/_____/\/____/ \/_/\/_/\/__/\/_/\/_/\/_/\/___L\ \
+               /\___/                                                             /\____/
+               \/__/                                                              \_/__/
+```
 
-![GitHub commit activity](https://img.shields.io/github/commit-activity/t/kmschang/kmschang)
-![GitHub last commit](https://img.shields.io/github/last-commit/kmschang/kmschang)
+Software engineer who likes things that go fast: race cars, quick APIs, and anything with a PCB.
 
-- 🎓 Senior Honors Computer Science and Engineering Student at University of Toledo
-- 🏎️ Upcoming Software Engineering Intern at General Motors: Motorsports in Charlotte, NC
-- 👨🏻‍💻 Founder / Developer @ [Sonnaz Group, LLC](https://www.sonnazgroup.com)
-- 📄 Resume
-    - [`Resume.pdf`](Resume.pdf)
-    - [`Resume.md`](resume.md)
-
----
-
-## 🛠️ Technical Skills
-
-- **Languages:** Python, PHP, JavaScript, Java, Swift, SwiftUI, MATLAB, C, C++, SQL
-- **Frontend Development**: HTML, CSS, Bootstrap, Tailwind, sass
-- **Backend Development:** NodeJS, nginx, MySQL, PostgreSQL, SQLite, MongoDB
-- **Frameworks:** Git, Docker, Bootstrap, Jira, FastAPI, Flask, Bash
-
----
-
-## 📫 Let’s Connect
-
-- LinkedIn: [linkedin.com/in/kyle-schang/](linkedin.com/in/kyle-schang/)
-- GitHub: [github.com/kmschang](https://www.github.com/kmschang)
-- Email: [kyle@schang.net](mailto:kyle@schang.net)
-- [Sonnaz Group](https://www.sonnazgroup.com): [kschang@sonnazgroup.com](mailto:kschang@sonnazgroup.com)
-
+- 🏁 Previously a software engineering intern at **General Motors Motorsports**
+- 🎓 Computer Science & Engineering (Honors) at the **University of Toledo**
+- 📱 Founder of **[Sonnaz Group](https://www.sonnazgroup.com)**, a small iOS app studio
